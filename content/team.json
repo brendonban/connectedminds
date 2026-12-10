@@ -5,9 +5,14 @@
       "name": "Julia Rosalyn Md Yazid",
       "jobtitle": "Principal Investigator",
       "degree": "PI",
-      "photo": "",
-      "bio": "",
-      "links": []
+      "photo": "/images/team/julia-rosalyn-md-yazid-2711919f.jpg",
+      "bio": "Julia is a PhD candidate and graduate research assistant at Sunway University. Her research integrates social neuroscience, cognitive psychology, and ageing neuropsychology where she is particularly interested in interbrain synchrony, electroencephalogram (EEG) hyperscanning, and joint agency. Her vision is to translate experimental findings into real-world solutions for cognitive ageing challenges. ",
+      "links": [
+        {
+          "type": "linkedin",
+          "href": "www.linkedin.com/in/julia-rosalyn"
+        }
+      ]
     },
     {
       "name": "Brendon Ban",

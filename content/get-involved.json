@@ -6,7 +6,7 @@
   "studyDetails": {
     "venue": "Human Performance Lab, Level 3, Sunway University",
     "dateTime": "Subject to your availability",
-    "duration": "100 minutes"
+    "duration": "120 minutes"
   },
   "eligibility": {
     "intro": "For the older adult group, participants should be:",
@@ -21,8 +21,8 @@
   },
   "partnerSection": "Social interaction is central to this research, so we ask you to sign up with a partner rather than assigning one for you. You're welcome to bring anyone you already have a relationship with — a friend, relative, or spouse — as long as they also meet the eligibility criteria above.",
   "compensation": [
-    "RM 30 Grab voucher per person for each lab session",
-    "Top performers on cognitive games can win an additional RM100 Grab voucher per person"
+    "RM 30 Touch n Go reload pin per person for each lab session",
+    "Top performers on cognitive games can win an additional RM100 Touch n Go reload pin per person"
   ],
   "timeline": {
     "note": "The entire programme consists of two lab sessions and a 2-week intervention at home.",
@@ -47,15 +47,27 @@
     {
       "group": "Younger Adult",
       "forms": [
-        { "label": "English", "href": "https://forms.gle/fzJRoV27MdiUeJ2w6" },
-        { "label": "Chinese", "href": "https://forms.gle/zr9o1aJk9Bki8NNV6" }
+        {
+          "label": "English",
+          "href": "https://forms.gle/fzJRoV27MdiUeJ2w6"
+        },
+        {
+          "label": "Chinese",
+          "href": "https://forms.gle/zr9o1aJk9Bki8NNV6"
+        }
       ]
     },
     {
       "group": "Older Adult",
       "forms": [
-        { "label": "English", "href": "https://forms.gle/YRYW94ZWyZUiPi9q8" },
-        { "label": "Chinese", "href": "https://forms.gle/EC8pLmhBHs6Lc7BP8" }
+        {
+          "label": "English",
+          "href": "https://forms.gle/YRYW94ZWyZUiPi9q8"
+        },
+        {
+          "label": "Chinese",
+          "href": "https://forms.gle/EC8pLmhBHs6Lc7BP8"
+        }
       ]
     }
   ]
